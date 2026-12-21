@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: docintel, POSTGRES_PASSWORD: docintel, POSTGRES_DB: docintel }
+    volumes: [pgdata:/var/lib/postgresql/data]
+  api:
+    build: .
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://docintel:docintel@db:5432/docintel
+      CORS_ORIGINS: http://localhost:8080
+    volumes: [uploads:/app/uploads]
+    ports: ["8000:8000"]
+    depends_on: [db]
+  web:
+    build: { context: ./frontend, args: { VITE_API_URL: "http://localhost:8000" } }
+    ports: ["8080:80"]
+    depends_on: [api]
+volumes: { pgdata: {}, uploads: {} }

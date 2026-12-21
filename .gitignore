@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+.env
+data/
+uploads/
+.pytest_cache/
+node_modules/
+frontend/dist/
+evaluation/dataset/
+*.db
+*.db-wal
+*.db-shm
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Node dependencies
+node_modules/
