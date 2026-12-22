@@ -78,7 +78,7 @@ Measured results (rule-based mode, this machine) are in [`evaluation/EVALUATION_
 | PDF / image / Excel / CSV pipelines | `app/services/document_processor.py`, `ocr.py`, `tabular.py`, `pipeline.py` |
 | Automated tests + results | `tests/`, `evaluation/TEST_RESULTS.txt` |
 | Evaluation report (measured) | `evaluation/EVALUATION_REPORT.md` |
-| Recorded walkthrough | record it yourself using `docs/WALKTHROUGH_SCRIPT.md` |
+| Recorded walkthrough | Recorded walkthrough | `Video link will be added here` |
 | AI prompts + AI-assisted-development disclosure | `app/prompts/`, `docs/PROMPTS_AND_AI_DISCLOSURE.md` |
 
 ## Known limitations (honest list)
@@ -88,4 +88,4 @@ Measured results (rule-based mode, this machine) are in [`evaluation/EVALUATION_
 * Keyword search uses SQL `LIKE`; use PostgreSQL full-text (`tsvector`) for very large corpora.
 * Hand-written/handwritten receipts, rotated multi-column scans and non-English text need extra OCR languages (`OCR_LANG`).
 
-Docs: [Architecture](docs/ARCHITECTURE.md) - [Database](docs/DATABASE.md) - [Prompts & AI disclosure](docs/PROMPTS_AND_AI_DISCLOSURE.md) - [Walkthrough script](docs/WALKTHROUGH_SCRIPT.md)
+Docs: [Architecture](docs/ARCHITECTURE.md) - [Database](docs/DATABASE.md) - [Prompts & AI disclosure](docs/PROMPTS_AND_AI_DISCLOSURE.md) 
