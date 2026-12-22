@@ -17,7 +17,8 @@ JSON SHAPE
 {
   "invoice_number": string|null, "invoice_date": string|null, "due_date": string|null,
   "supplier_name": string|null, "customer_name": string|null, "currency": string|null,
-  "subtotal": number|null, "tax": number|null, "shipping": number|null,\n  "discount": number|null, "other_charges": number|null, "total": number|null,
+  "subtotal": number|null, "tax": number|null, "shipping": number|null,
+  "discount": number|null, "other_charges": number|null, "total": number|null,
   "line_items": [{"description": string|null, "quantity": number|null, "unit_price": number|null, "amount": number|null}],
   "field_confidence": {"<field>": number},
   "missing_fields": [string]
