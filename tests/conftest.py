@@ -63,4 +63,10 @@ def upload_and_wait(client, path: Path, name: str | None = None) -> dict:
     return client.get(f"/documents/{doc_id}").json()
 
 
-needs_tesseract = pytest.mark.skipif(__import__("shutil").which("tesseract") is None, reason="tesseract binary not installed")
+def _tesseract_ready() -> bool:
+    from app.services.ocr import ocr_status
+
+    return ocr_status()["available"]  # same lookup the app uses (PATH, TESSERACT_CMD, Windows folders)
+
+
+needs_tesseract = pytest.mark.skipif(not _tesseract_ready(), reason="tesseract not installed or language data missing")

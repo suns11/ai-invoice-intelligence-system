@@ -6,7 +6,7 @@ import pytest
 from app.config import settings
 from app.services.queue import job_queue
 from evaluation import synth
-from tests.conftest import upload, upload_and_wait
+from tests.conftest import needs_tesseract, upload, upload_and_wait
 
 
 def pdf(tmp, inv, name="inv.pdf"):
@@ -204,7 +204,7 @@ def test_health_and_stats(client):
     assert s["documents"]["total"] > 0 and 0 <= s["success_rate"] <= 1 and s["processing_ms"]["p95"] >= 0
 
 
-@pytest.mark.skipif(shutil.which("tesseract") is None, reason="needs tesseract")
+@needs_tesseract
 def test_scanned_image_end_to_end(client, tmp, make_inv):
     inv = make_inv("A")
     png = synth.to_png(pdf(tmp, inv), tmp / "scan.png", dpi=170)
