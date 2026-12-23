@@ -78,7 +78,7 @@ Measured results (rule-based mode, this machine) are in [`evaluation/EVALUATION_
 | PDF / image / Excel / CSV pipelines | `app/services/document_processor.py`, `ocr.py`, `tabular.py`, `pipeline.py` |
 | Automated tests + results | `tests/`, `evaluation/TEST_RESULTS.txt` |
 | Evaluation report (measured) | `evaluation/EVALUATION_REPORT.md` |
-| Recorded walkthrough | `https://drive.google.com/file/d/1llcZt926icrvDZYUv4JqxEB2lVuKmumf/view?usp=sharing` |
+| Recorded walkthrough | [Watch the video](https://drive.google.com/file/d/1llcZt926icrvDZYUv4JqxEB2lVuKmumf/view?usp=sharing) |
 | AI prompts + AI-assisted-development disclosure | `app/prompts/`, `docs/PROMPTS_AND_AI_DISCLOSURE.md` |
 
 ## Known limitations (honest list)
